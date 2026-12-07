@@ -1,5 +1,5 @@
 ﻿PROG5 — vérification de l'environnement
-Date    : 2026-12-07 19:04
+Date    : 2026-12-07 19:07
 Système : Windows 10.0.26300.0
 
 [OK] git 2.45.1.windows.1 (Miahy03 <hei.miahy.2@gmail.com>)
